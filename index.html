@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Match the Plant Parts - Educational Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Decorative background clouds -->
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+
+    <!-- START SCREEN -->
+    <div id="startScreen" class="start-screen">
+        <div class="start-container">
+            <div class="logo-container">
+                <img src="https://cdn-icons-png.flaticon.com/512/628/628283.png" alt="Plant Logo" class="logo-image">
+            </div>
+            <h1 class="game-title">Match the Plant Parts</h1>
+            <p class="game-subtitle">Drag and drop each part to build a complete plant!</p>
+            <button id="startBtn" class="start-button">
+                <span>🌱 Start Game</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="gameScreen" class="game-screen hidden">
+        <!-- Progress Header -->
+        <div class="progress-header">
+            <h2 class="progress-text">Parts Matched: <span id="scoreDisplay">0</span>/6</h2>
+        </div>
+
+        <div class="game-container">
+            <!-- PLANT AREA (Drop Zones) -->
+            <div class="plant-area">
+                <!-- Ground decoration -->
+                <div class="ground-layer"></div>
+                
+                <!-- Drop zones for each plant part -->
+                <div class="drop-zone sun-zone" data-accept="sun" data-label="Sun">
+                    <span class="zone-label">Sun</span>
+                </div>
+                
+                <div class="drop-zone flower-zone" data-accept="flower" data-label="Flower">
+                    <span class="zone-label">Flower</span>
+                </div>
+                
+                <div class="drop-zone leaf-zone" data-accept="leaf" data-label="Leaf">
+                    <span class="zone-label">Leaf</span>
+                </div>
+                
+                <div class="drop-zone stem-zone" data-accept="stem" data-label="Stem">
+                    <span class="zone-label">Stem</span>
+                </div>
+                
+                <div class="drop-zone roots-zone" data-accept="roots" data-label="Roots">
+                    <span class="zone-label">Roots</span>
+                </div>
+                
+                <div class="drop-zone soil-zone" data-accept="soil" data-label="Soil">
+                    <span class="zone-label">Soil</span>
+                </div>
+            </div>
+
+            <!-- DRAGGABLE ITEMS AREA -->
+            <div class="items-area">
+                <div class="drag-item" draggable="true" data-part="sun">
+                    <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png" alt="Sun" class="item-image">
+                    <p class="item-label">Sun</p>
+                </div>
+
+                <div class="drag-item" draggable="true" data-part="flower">
+                    <img src="https://cdn-icons-png.flaticon.com/512/765/765613.png" alt="Flower" class="item-image">
+                    <p class="item-label">Flower</p>
+                </div>
+
+                <div class="drag-item" draggable="true" data-part="leaf">
+                    <img src="https://cdn-icons-png.flaticon.com/512/290/290976.png" alt="Leaf" class="item-image">
+                    <p class="item-label">Leaf</p>
+                </div>
+
+                <div class="drag-item" draggable="true" data-part="stem">
+                    <img src="https://cdn-icons-png.flaticon.com/512/290/290993.png" alt="Stem" class="item-image">
+                    <p class="item-label">Stem</p>
+                </div>
+
+                <div class="drag-item" draggable="true" data-part="roots">
+                    <img src="https://cdn-icons-png.flaticon.com/512/290/290982.png" alt="Roots" class="item-image">
+                    <p class="item-label">Roots</p>
+                </div>
+
+                <div class="drag-item" draggable="true" data-part="soil">
+                    <img src="https://cdn-icons-png.flaticon.com/512/290/290964.png" alt="Soil" class="item-image">
+                    <p class="item-label">Soil</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Instructions Footer -->
+        <div class="instructions">
+            <p>🌱 Drag each plant part from the right and drop it into the correct position on the plant diagram</p>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="success-icon">🌻</div>
+            <h2>Excellent Work!</h2>
+            <p>You've successfully matched all parts of the plant!</p>
+            <button id="playAgainBtn" class="play-again-button">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
